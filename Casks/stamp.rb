@@ -1,6 +1,6 @@
 cask "stamp" do
-  version "1.0.0"
-  sha256 "d30ebd9dd0bb77673e23d7412d392eba2d510b3d010867bd10ac475fc4feafb1"
+  version "1.0.1"
+  sha256 "416da31a206b963d03808e5677f4b74c36af073ec7791638fa714ec8d37837cc"
 
   url "https://github.com/finnigja/stamp/releases/download/v#{version}/Stamp-#{version}.app.zip"
   name "Stamp"
