@@ -1,6 +1,6 @@
 cask "pad" do
   version "1.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "11b9f096eeab54d9a52b3a13e42311eb590bc6b511170940c11fbc90012d0c39"
 
   url "https://github.com/finnigja/pad/releases/download/v#{version}/Pad-#{version}.app.zip"
   name "Pad"
