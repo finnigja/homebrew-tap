@@ -11,9 +11,11 @@ cask "pad" do
 
   app "Pad.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Pad.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-cr", "{{appdir}}/Pad.app"],
+        writable_paths: ["Pad.app"],
+        writable_base:  :appdir
   end
 
   zap trash: [

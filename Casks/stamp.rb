@@ -11,12 +11,12 @@ cask "stamp" do
 
   app "Stamp.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Stamp.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-cr", "{{appdir}}/Stamp.app"],
+        writable_paths: ["Stamp.app"],
+        writable_base:  :appdir
   end
 
-  zap trash: [
-    "~/Library/Preferences/com.stamp.app.plist",
-  ]
+  zap trash: "~/Library/Preferences/com.stamp.app.plist"
 end
