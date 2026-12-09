@@ -7,7 +7,7 @@ cask "pad" do
   desc "Basic text scratchpad that persists across restarts"
   homepage "https://github.com/finnigja/pad"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Pad.app"
 

@@ -7,7 +7,7 @@ cask "stamp" do
   desc "Floating timestamp overlay for screenshots"
   homepage "https://github.com/finnigja/stamp"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Stamp.app"
 
